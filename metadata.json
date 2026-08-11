@@ -1,0 +1,10 @@
+{
+  "name": "Remix كم بتقعد؟ — Al-Baha Smart Trip Planner",
+  "description": "مخطط الرحلات الذكي لمنطقة الباحة — حساب الجدولة الزمنية، تحليل هامش الأمان (Slack)، والمحاكاة التفاعلية (What-If)، وتوثيق يومايت الرحلة بالذكاء الاصطناعي.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
